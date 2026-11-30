@@ -39,6 +39,26 @@
     "termini_text": "Desconegut",
     "titol": "Resolución de 30 de octubre de 2026, del Instituto de Mayores y Servicios Sociales, por la que se aprueba la convocatoria para la elección de operaciones en el marco del Programa de Inclusión Social, Garantía Infantil y Lucha Contra la Pobreza (FSE+)"
   },
+  "boe:BOE-A-2026-25078": {
+    "accions": "Monitorar la publicació de la convocatòria específica per comprovar l'articulat definitiu de persones beneficiàries i valorar si permet la participació d'escoles cooperatives.",
+    "actualitzada": "2026-11-30",
+    "adaptacio": "L'escola només hi podria participar com a entorn d'aplicació pilot o sòcia d'un consorci liderat per entitats del Tercer Sector o centres de recerca per avaluar programes socioeducatius d'inclusió amb infants en situació de vulnerabilitat.",
+    "elegibilitat": "Dubtós",
+    "encaix": 2,
+    "estat": "descartada",
+    "font": "BOE (Estat)",
+    "id": "boe:BOE-A-2026-25078",
+    "import_total": "Desconegut",
+    "link": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25078",
+    "motiu_elegibilitat": "El preàmbul posa el focus en les entitats del Tercer Sector d'Acció Social (Llei 43/2015, generalment associacions i fundacions sense ànim de lucre) i administracions públiques. Com que el text publicat correspon a les bases reguladores i no es detalla l'articulat complet de beneficiaris, caldrà confirmar a la convocatòria si s'admeten cooperatives de treball associat de l'economia social.",
+    "organisme": "Ministerio de Inclusión, Seguridad Social y Migraciones",
+    "primera": "2026-11-30",
+    "requisits": "Execució de projectes d'innovació i experimentació social en matèria d'inclusió; incorporació d'avaluació d'impacte amb metodologia contrafactual o experimental; entitats vinculades a l'acció social i inclusió; concurrència competitiva a escala estatal.",
+    "resum": "Ordre ministerial que estableix les bases per subvencionar projectes pilot d'innovació i experimentació social destinats a la inclusió de persones vulnerables, amb un fort component d'avaluació científica d'impacte contrafactual (assaigs aleatoritzats o quasiexperimentals).",
+    "termini_data": "",
+    "termini_text": "Pendent de la publicació de la convocatòria oficial (només s'han aprovat les bases reguladores)",
+    "titol": "Orden ISM/1277/2026, de 20 de noviembre: Bases reguladoras de subvenciones para proyectos de innovación y experimentación social para la inclusión"
+  },
   "boe:BOE-B-2026-37945": {
     "accions": "Consultar la convocatòria completa a la BDNS (ID 942473) per revisar quins cursos concrets d'alumnat hi poden participar i valorar amb l'equip docent si es presenta candidatura.",
     "actualitzada": "2026-11-18",
