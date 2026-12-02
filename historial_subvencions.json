@@ -407,6 +407,18 @@
     "resultat": "descartada",
     "vist": "2026-11-30"
   },
+  "boe:BOE-A-2026-25274": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-A-2026-25276": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-A-2026-25279": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
   "boe:BOE-B-2026-31848": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -2695,6 +2707,42 @@
     "resultat": "descartada",
     "vist": "2026-11-30"
   },
+  "boe:BOE-B-2026-39753": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39778": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39779": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39789": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39790": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39791": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39792": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39793": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "boe:BOE-B-2026-39794": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
   "cido:https://cido.diba.cat/subvencions/16994225": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -2794,6 +2842,18 @@
   "cido:https://cido.diba.cat/subvencions/22512635": {
     "resultat": "descartada",
     "vist": "2026-11-24"
+  },
+  "cido:https://cido.diba.cat/subvencions/22579844": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
+  },
+  "cido:https://cido.diba.cat/subvencions/22579880": {
+    "resultat": "oportunitat",
+    "vist": "2026-12-02"
+  },
+  "cido:https://cido.diba.cat/subvencions/6052304": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
   },
   "cido:https://cido.diba.cat/subvencions/9721324": {
     "resultat": "descartada",
@@ -7658,6 +7718,10 @@
   "raisc:6800-19-029": {
     "resultat": "descartada",
     "vist": "2026-11-24"
+  },
+  "raisc:6800-26-006": {
+    "resultat": "descartada",
+    "vist": "2026-12-02"
   },
   "raisc:6800-26-023": {
     "resultat": "descartada",
