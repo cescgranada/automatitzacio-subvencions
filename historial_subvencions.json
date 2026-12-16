@@ -555,6 +555,22 @@
     "resultat": "descartada",
     "vist": "2026-12-14"
   },
+  "boe:BOE-A-2026-26311": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-A-2026-26336": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-A-2026-26357": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-A-2026-26358": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
   "boe:BOE-B-2026-31848": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -3283,6 +3299,58 @@
     "resultat": "descartada",
     "vist": "2026-12-14"
   },
+  "boe:BOE-B-2026-41100": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41118": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41129": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41130": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41131": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41132": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41133": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41134": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41135": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41136": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41137": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41138": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
+  "boe:BOE-B-2026-41139": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
   "cido:https://cido.diba.cat/subvencions/16994225": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -3398,6 +3466,10 @@
   "cido:https://cido.diba.cat/subvencions/22579880": {
     "resultat": "oportunitat",
     "vist": "2026-12-02"
+  },
+  "cido:https://cido.diba.cat/subvencions/22646465": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
   },
   "cido:https://cido.diba.cat/subvencions/6052304": {
     "resultat": "descartada",
@@ -8603,6 +8675,10 @@
     "resultat": "descartada",
     "vist": "2026-10-05"
   },
+  "web:https://www.bcn.coop/category/noticies/#coopolis2026unanydeferxarxaiobrircamins": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
+  },
   "web:https://www.bcn.coop/category/noticies/#coopolisalllargdelsanysatravesdeduespublicacions": {
     "resultat": "descartada",
     "vist": "2026-11-05"
@@ -8638,6 +8714,10 @@
   "web:https://www.bcn.coop/coopolis-al-llarg-dels-anys-publicacions/": {
     "resultat": "descartada",
     "vist": "2026-11-05"
+  },
+  "web:https://www.bcn.coop/coopolis-xifres-2026/": {
+    "resultat": "descartada",
+    "vist": "2026-12-16"
   },
   "web:https://www.bcn.coop/economies-feministes/": {
     "resultat": "descartada",
