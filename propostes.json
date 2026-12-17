@@ -158,5 +158,25 @@
     "termini_data": "2027-01-05",
     "termini_text": "Fins al 5 de gener de 2027",
     "titol": "Convocatoria 24ns Premis eduCAC"
+  },
+  "web:https://ajuntament.barcelona.cat/ca/informacio-administrativa/subvencions/convocatoria-general-de-subvencions-projectes-activitats-i-serveis-de-districte-i-de-ciutat-lany-2027": {
+    "accions": "Revisar l'apèndix de programes per seleccionar la línia temàtica o de Districte (Gràcia) més adient i començar a redactar el formulari del projecte abans de l'obertura del tràmit el 8 de gener de 2027.",
+    "actualitzada": "2026-12-17",
+    "adaptacio": "Centrar la proposta en projectes comunitaris oberts al barri o de ciutat (arts/cultura, transició ecològica, suport a la comunitat educativa o extraescolars 360) per no sol·licitar ajut per a la despesa escolar concertada ordinària.",
+    "elegibilitat": "Sí",
+    "encaix": 9,
+    "estat": "oportunitat",
+    "font": "Ajuntament BCN (subvencions)",
+    "id": "web:https://ajuntament.barcelona.cat/ca/informacio-administrativa/subvencions/convocatoria-general-de-subvencions-projectes-activitats-i-serveis-de-districte-i-de-ciutat-lany-2027",
+    "import_total": "Desconegut",
+    "link": "https://ajuntament.barcelona.cat/ca/informacio-administrativa/subvencions/convocatoria-general-de-subvencions-projectes-activitats-i-serveis-de-districte-i-de-ciutat-lany-2027",
+    "motiu_elegibilitat": "La convocatòria general de l'Ajuntament de Barcelona admet la presentació de persones jurídiques (com cooperatives) per a projectes d'interès públic i ciutadà a la ciutat o al Districte de Gràcia, sempre que s'ajustin a les modalitats previstes.",
+    "organisme": "Ajuntament de Barcelona",
+    "primera": "2026-12-17",
+    "requisits": "1) Ser persona jurídica legalment constituïda que operi o desenvolupi el projecte a Barcelona/districte. 2) Tramitació exclusivament telemàtica amb formulari de projecte normalitzat. 3) Presentació de documentació administrativa preceptiva (declaració de transparència i compliment de la normativa de morositat).",
+    "resum": "Convocatòria anual paraigua de l'Ajuntament de Barcelona per finançar projectes, serveis i activitats d'àmbit de ciutat o de districte en múltiples àrees temàtiques (cultura, infància, joventut, ecologia, drets socials, educació i territori).",
+    "termini_data": "2027-01-28",
+    "termini_text": "Del 08 al 28 de gener de 2027 (ambdós inclosos)",
+    "titol": "Convocatòria general de subvencions per a projectes, activitats i serveis de districte i de ciutat per a l'any 2027"
   }
 }

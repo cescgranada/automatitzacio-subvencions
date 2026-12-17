@@ -3391,6 +3391,50 @@
     "resultat": "descartada",
     "vist": "2026-12-16"
   },
+  "boe:BOE-B-2026-41261": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41388": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41403": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41415": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41416": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41423": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41424": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41425": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41426": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41427": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
+  "boe:BOE-B-2026-41428": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
+  },
   "cido:https://cido.diba.cat/subvencions/16994225": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -3418,6 +3462,10 @@
   "cido:https://cido.diba.cat/subvencions/21072283": {
     "resultat": "descartada",
     "vist": "2026-10-05"
+  },
+  "cido:https://cido.diba.cat/subvencions/21472767": {
+    "resultat": "descartada",
+    "vist": "2026-12-17"
   },
   "cido:https://cido.diba.cat/subvencions/21863856": {
     "resultat": "descartada",
@@ -8658,6 +8706,10 @@
   "web:https://ajuntament.barcelona.cat/ca/informacio-administrativa/subvencions/convocatoria-del-programa-bonus-consum-barcelona-fase-1-any-2026": {
     "resultat": "descartada",
     "vist": "2026-10-05"
+  },
+  "web:https://ajuntament.barcelona.cat/ca/informacio-administrativa/subvencions/convocatoria-general-de-subvencions-projectes-activitats-i-serveis-de-districte-i-de-ciutat-lany-2027": {
+    "resultat": "oportunitat",
+    "vist": "2026-12-17"
   },
   "web:https://ajuntament.barcelona.cat/ca/informacio-administrativa/subvencions/subvencions-en-regim-de-concurrencia-no-competitiva-al-suport-les-sales-de-musica-en-viu-de-petit-format-de-la-ciutat-de-barcelona-any-2026": {
     "resultat": "descartada",
