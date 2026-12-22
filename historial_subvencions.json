@@ -3511,6 +3511,14 @@
     "resultat": "descartada",
     "vist": "2026-12-21"
   },
+  "boe:BOE-B-2026-42021": {
+    "resultat": "descartada",
+    "vist": "2026-12-22"
+  },
+  "boe:BOE-B-2026-42053": {
+    "resultat": "descartada",
+    "vist": "2026-12-22"
+  },
   "cido:https://cido.diba.cat/subvencions/16994225": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -3642,6 +3650,10 @@
   "cido:https://cido.diba.cat/subvencions/22678404": {
     "resultat": "oportunitat",
     "vist": "2026-12-21"
+  },
+  "cido:https://cido.diba.cat/subvencions/22688789": {
+    "resultat": "descartada",
+    "vist": "2026-12-22"
   },
   "cido:https://cido.diba.cat/subvencions/6052304": {
     "resultat": "descartada",
@@ -8823,6 +8835,10 @@
     "resultat": "descartada",
     "vist": "2026-10-05"
   },
+  "web:https://fundaciobofill.cat/crides#load-more": {
+    "resultat": "descartada",
+    "vist": "2026-12-22"
+  },
   "web:https://fundacionlacaixa.org/ca/beques-recerca-francesc-moragas": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -8866,6 +8882,10 @@
   "web:https://www.bcn.coop/category/noticies/#jovessihabitsdeconsum9sessionsperdescobriraltresmaneresdeconsumirtreballariviure": {
     "resultat": "descartada",
     "vist": "2026-10-05"
+  },
+  "web:https://www.bcn.coop/category/noticies/#laprimeralleidessdecatalunyapendentdelaprovaciodefinitivaalgener": {
+    "resultat": "descartada",
+    "vist": "2026-12-22"
   },
   "web:https://www.bcn.coop/category/noticies/#laregularitzaciohaestatimpulsadapelpoble": {
     "resultat": "descartada",
@@ -8918,6 +8938,10 @@
   "web:https://www.bcn.coop/migracions/": {
     "resultat": "descartada",
     "vist": "2026-10-05"
+  },
+  "web:https://www.bcn.coop/primera-llei-ess-catalunya-aprovacio-gener/": {
+    "resultat": "descartada",
+    "vist": "2026-12-22"
   },
   "web:https://www.bcn.coop/regularitzacio-impulsada-pel-poble/": {
     "resultat": "descartada",
