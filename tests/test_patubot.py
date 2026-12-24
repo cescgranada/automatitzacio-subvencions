@@ -40,6 +40,18 @@ def test_raisc_sense_termini_es_conserva():
     assert fonts.admet_raisc(raisc(data_fi_termini_presentaci_sol_licitud=None, data_fi_presentaci_sol="Obert"), AVUI)
 
 
+def test_cido_admet_barcelona_organismes_no_locals_i_premis_educatius():
+    def cido(ens, titol):
+        return fonts.admet_cido({"nom_ens": ens, "resum": titol})
+
+    assert cido("Diputació de Barcelona", "Subvencions a projectes comunitaris")
+    assert cido("Ministerio de Educación, Formación Profesional y Deportes", "Premios Nacionales eTwinning 2027")
+    assert cido("Ajuntament de Figueres", "XXII Premi d'experiències educatives Josep Pallach 2027")
+    assert not cido("Ajuntament d'Albinyana", "Premis als participants en la rua del Carnaval 2027")
+    assert not cido("Ajuntament de Cornellà de Llobregat", "Subvencions per a projectes de caràcter juvenil, any 2027")
+    assert not cido("Consell Comarcal del Tarragonès", "Premis Tarragonès 2026")
+
+
 def test_boe_extreu_nomes_convocatories_de_seccions_rellevants():
     j = {"data": {"sumario": {"diario": [{"seccion": [
         {"codigo": "1", "departamento": {"nombre": "X", "epigrafe": {"item": {"identificador": "A", "titulo": "Se convocan ayudas"}}}},

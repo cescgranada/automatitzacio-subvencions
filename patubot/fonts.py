@@ -80,8 +80,17 @@ def fonts_raisc(sessio, avui: date) -> list[dict]:
 
 
 # ------------------------------------------------------------------ CIDO
+def admet_cido(r: dict) -> bool:
+    """Tot el de Barcelona i el dels organismes que no són locals. Dels altres ens locals, només premis educatius."""
+    ens = norm(r.get("nom_ens"))
+    if "barcelona" in ens or not any(m in ens for m in config.ENS_LOCALS):
+        return True
+    titol = norm(r.get("resum"))
+    return any(p in titol for p in config.PARAULES_PREMI) and any(p in titol for p in config.PARAULES_EDUCACIO)
+
+
 def fonts_cido(sessio, avui: date) -> list[dict]:
-    """Convocatòries amb termini obert d'entitats de Barcelona (Ajuntament, Diputació, AMB, consorcis)."""
+    """Convocatòries amb termini obert que passen el filtre d'admet_cido."""
     desde = (avui - timedelta(days=config.DIES_FINESTRA)).isoformat()
     r = sessio.get(f"{SOCRATA}/3gku-b36y.json", timeout=90, params={
         "$where": f"estat = 'Termini obert' AND data_pub >= '{desde}T00:00:00'",
@@ -91,7 +100,7 @@ def fonts_cido(sessio, avui: date) -> list[dict]:
     r.raise_for_status()
     items = []
     for x in r.json():
-        if "barcelona" not in norm(x.get("nom_ens")):
+        if not admet_cido(x):
             continue
         link = (x.get("enlla") or {}).get("url", "")
         items.append({

@@ -17,6 +17,7 @@ PANELL_URL = "https://subvencions-nou-patufet.vercel.app/"
 FONTS_MANUALS = [
     ("EduCaixa", "https://educaixa.org/ca/convocatories"),
     ("Fundació Carulla", "https://fundaciocarulla.cat/"),
+    ("Cooperatives de Treball (calendari trimestral d'ajuts)", "https://www.cooperativestreball.coop/acompanyem/ajuts-subvencions"),
 ]
 
 # Models de Gemini, per ordre de preferència (si un està retirat, prova el següent)
@@ -41,6 +42,13 @@ FINALITATS_EXCLOSES = (
     "acces a l'habitatge", "comerc, turisme",
 )
 BENEFICIARIS_VALIDS = ("juridiques", "pyme", "gran empresa")  # descarta "només persones físiques"
+
+# --- Filtre territorial del CIDO ------------------------------------------
+# Dels ens locals de fora de Barcelona només passen els premis i concursos educatius (sense accents).
+ENS_LOCALS = ("ajuntament", "consell comarcal", "diputacio", "mancomunitat", "entitat municipal", "conselh generau",
+              "patronat municipal", "institut municipal", "consorci")
+PARAULES_PREMI = ("premi", "concurs")
+PARAULES_EDUCACIO = ("educati", "educacio", "escol", "docent", "pedagog")
 
 # --- Webs que cal rascar (no tenen API) ----------------------------------
 FONTS_WEB = [
@@ -95,5 +103,6 @@ QUÈ INTERESSA:
 QUÈ NO INTERESSA:
 agricultura/ramaderia, recerca universitària, infraestructures viàries, ajuts només per a grans empreses mercantils,
 beques individuals per a alumnes (menjador/transport/material), esport d'elit, convocatòries d'altres municipis que
-no siguin Barcelona, ajuts només per a persones físiques o només per a entitats sense ànim de lucre.
+no siguin Barcelona (tret dels premis educatius oberts a centres de tot Catalunya), ajuts només per a persones físiques
+o només per a entitats sense ànim de lucre.
 """

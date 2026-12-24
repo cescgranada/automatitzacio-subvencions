@@ -22,7 +22,9 @@ pensats per a R+D empresarial i tenen el preu corresponent. Això és una altern
    - **RAISC** (Registre de subvencions de Catalunya): Generalitat, diputacions i Ajuntament de Barcelona, amb dades
      estructurades (beneficiaris, finalitat, import, termini). Es filtra *abans* de la IA: altres municipis, altres
      territoris, només persones físiques, agricultura, convocatòries ja caducades...
-   - **CIDO** (Diputació de Barcelona), **BOE** (API oficial) i les webs de fundacions (la Caixa, Bofill, EduCaixa,
+   - **CIDO** (Diputació de Barcelona): entitats de Barcelona, organismes no locals (Generalitat, ministeris,
+     universitats, fundacions) i, dels altres ajuntaments, només els premis i concursos educatius.
+   - **BOE** (API oficial) i les webs de fundacions (la Caixa, Bofill, EduCaixa,
      Carulla, Banc Sabadell, Ajuntament BCN).
 2. **Triatge amb IA** (Gemini): puntua 1-10 cada ítem pel títol i les dades. Només passen els ≥ 5.
 3. **Anàlisi profunda**: es llegeix la pàgina de cada candidata i la IA en treu termini real, import, requisits i
