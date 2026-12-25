@@ -28,6 +28,7 @@ def main() -> int:
 
     items, ok, errors = fonts.recull_tot(sessio, avui)
     print(f"  Fonts OK: {len(ok)} | amb error: {len(errors)} | ítems: {len(items)}")
+    print(f"  Per font: {', '.join(ok)}")
     crisi = fonts_en_crisi(ok, errors)
 
     historial = estat.carrega_historial()

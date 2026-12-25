@@ -98,8 +98,9 @@ def fonts_cido(sessio, avui: date) -> list[dict]:
         "$limit": 2000,
     })
     r.raise_for_status()
+    files = r.json()
     items = []
-    for x in r.json():
+    for x in files:
         if not admet_cido(x):
             continue
         link = (x.get("enlla") or {}).get("url", "")
@@ -111,6 +112,9 @@ def fonts_cido(sessio, avui: date) -> list[dict]:
             "context": f"Entitat: {x.get('nom_ens')} | Publicada: {(x.get('data_pub') or '')[:10]} | Termini obert",
             "termini_data": None,
         })
+    de_barcelona = sum("barcelona" in norm(x.get("nom_ens")) for x in files)
+    ultima = max(((x.get("data_pub") or "")[:10] for x in files), default="cap")
+    print(f"  CIDO: rebudes {len(files)} ({de_barcelona} de Barcelona) | admeses {len(items)} | última publicació {ultima}")
     return items
 
 
