@@ -52,6 +52,19 @@ def test_cido_admet_barcelona_organismes_no_locals_i_premis_educatius():
     assert not cido("Consell Comarcal del Tarragonès", "Premis Tarragonès 2026")
 
 
+def test_cido_web_filtra_per_l_ens_de_l_enllac():
+    def targeta(num, nom, titol):
+        return f'<div class="panel panel-default"><h3><a href="/subvencions/{num}/{nom}">{titol}</a></h3></div>'
+
+    html = (targeta(1, "xxii-premi-dexperiencies-educatives-josep-pallach-2027-ajuntament-de-figueres",
+                    "XXII Premi d'experiències educatives Josep Pallach 2027")
+            + targeta(2, "premis-de-carnaval-2027-ajuntament-de-sant-feliu-de-guixols", "Premis de Carnaval 2027")
+            + targeta(3, "premios-nacionales-etwinning-2027-ministerio-de-educacion", "Premios Nacionales eTwinning 2027"))
+    res = fonts.items_cido_web(html)
+    assert [r["id"] for r in res] == ["cido:https://cido.diba.cat/subvencions/1", "cido:https://cido.diba.cat/subvencions/3"]
+    assert res[0]["link"].startswith("https://cido.diba.cat/subvencions/1/xxii-premi")
+
+
 def test_boe_extreu_nomes_convocatories_de_seccions_rellevants():
     j = {"data": {"sumario": {"diario": [{"seccion": [
         {"codigo": "1", "departamento": {"nombre": "X", "epigrafe": {"item": {"identificador": "A", "titulo": "Se convocan ayudas"}}}},

@@ -22,7 +22,7 @@ pensats per a R+D empresarial i tenen el preu corresponent. Això és una altern
    - **RAISC** (Registre de subvencions de Catalunya): Generalitat, diputacions i Ajuntament de Barcelona, amb dades
      estructurades (beneficiaris, finalitat, import, termini). Es filtra *abans* de la IA: altres municipis, altres
      territoris, només persones físiques, agricultura, convocatòries ja caducades...
-   - **CIDO** (Diputació de Barcelona): entitats de Barcelona, organismes no locals (Generalitat, ministeris,
+   - **CIDO** (Diputació de Barcelona), dades obertes i cercador web: entitats de Barcelona, organismes no locals (Generalitat, ministeris,
      universitats, fundacions) i, dels altres ajuntaments, només els premis i concursos educatius.
    - **BOE** (API oficial) i les webs de fundacions (la Caixa, Bofill, EduCaixa,
      Carulla, Banc Sabadell, Ajuntament BCN).

@@ -2,6 +2,7 @@
 {"id", "titol", "font", "link", "context", "termini_data"}.
 Si una font falla, llança una excepció (el cridador la registra: mai en silenci)."""
 import os
+import re
 from datetime import date, timedelta
 from urllib.parse import urljoin
 
@@ -12,6 +13,7 @@ from .util import clau_titol, norm, parse_data
 
 SOCRATA = "https://analisi.transparenciacatalunya.cat/resource"
 BOE_SUMARI = "https://www.boe.es/datosabiertos/api/boe/sumario/{}"
+CIDO_WEB = "https://cido.diba.cat/subvencions"
 SCRAPINGBEE = "https://app.scrapingbee.com/api/v1/"
 
 
@@ -116,6 +118,36 @@ def fonts_cido(sessio, avui: date) -> list[dict]:
     ultima = max(((x.get("data_pub") or "")[:10] for x in files), default="cap")
     print(f"  CIDO: rebudes {len(files)} ({de_barcelona} de Barcelona) | admeses {len(items)} | última publicació {ultima}")
     return items
+
+
+def items_cido_web(html: str) -> list[dict]:
+    """Cercador web del CIDO: hi ha organismes que no surten a les dades obertes. L'ens convocant és al final de l'enllaç."""
+    items = []
+    for targeta in BeautifulSoup(html, "html.parser").select("div.panel-default"):
+        a = targeta.find("a", href=re.compile(r"/\d+/"))
+        titol = targeta.find(["h1", "h2", "h3", "h4"]) or a
+        if not a:
+            continue
+        num, nom = re.search(r"/(\d+)/([^/?#]*)", a["href"]).groups()
+        titol = titol.get_text(" ", strip=True)
+        if not admet_cido({"nom_ens": nom.replace("-", " "), "resum": titol}):
+            continue
+        items.append({
+            "id": f"cido:{CIDO_WEB}/{num}",
+            "titol": titol[:250],
+            "font": "CIDO (Diputació de Barcelona)",
+            "link": urljoin(CIDO_WEB, a["href"]),
+            "context": targeta.get_text(" ", strip=True)[:500],
+            "termini_data": None,
+        })
+    return items
+
+
+def fonts_cido_web(sessio) -> list[dict]:
+    html = descarrega(sessio, CIDO_WEB, timeout=20)
+    if "panel-default" not in html:
+        raise RuntimeError("la pàgina no conté cap convocatòria (potser ha canviat el disseny)")
+    return items_cido_web(html)
 
 
 # ------------------------------------------------------------------ BOE
@@ -233,6 +265,7 @@ def recull_tot(sessio, avui: date) -> tuple[list[dict], list[str], list[str]]:
     """Retorna (ítems deduplicats, fonts OK, fonts amb error i motiu)."""
     tasques = [("RAISC", lambda: fonts_raisc(sessio, avui)),
                ("CIDO", lambda: fonts_cido(sessio, avui)),
+               ("Cercador web de la Diputació", lambda: fonts_cido_web(sessio)),
                ("BOE", lambda: fonts_boe(sessio, avui))]
     tasques += [(n, (lambda n=n, u=u, j=j: fonts_web(sessio, n, u, j))) for n, u, j in config.FONTS_WEB]
 
@@ -249,7 +282,7 @@ def recull_tot(sessio, avui: date) -> tuple[list[dict], list[str], list[str]]:
     vistos, unics = set(), []
     for it in items:
         k = it["id"] if it["id"].startswith(("web:", "boe:")) else (clau_titol(it["titol"]) or it["id"])
-        if k not in vistos:
-            vistos.add(k)
+        if k not in vistos and it["id"] not in vistos:
+            vistos |= {k, it["id"]}
             unics.append(it)
     return unics, ok, errors
