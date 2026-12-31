@@ -619,6 +619,18 @@
     "resultat": "descartada",
     "vist": "2026-12-30"
   },
+  "boe:BOE-A-2026-27667": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
+  "boe:BOE-A-2026-27670": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
+  "boe:BOE-A-2026-27671": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
   "boe:BOE-B-2026-31848": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -3807,6 +3819,26 @@
     "resultat": "descartada",
     "vist": "2026-12-29"
   },
+  "boe:BOE-B-2026-42987": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
+  "boe:BOE-B-2026-43019": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
+  "boe:BOE-B-2026-43020": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
+  "boe:BOE-B-2026-43021": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
+  "boe:BOE-B-2026-43027": {
+    "resultat": "descartada",
+    "vist": "2026-12-31"
+  },
   "cido:https://cido.diba.cat/subvencions/13261189": {
     "resultat": "descartada",
     "vist": "2026-12-24"
@@ -3958,6 +3990,10 @@
   "cido:https://cido.diba.cat/subvencions/22688789": {
     "resultat": "descartada",
     "vist": "2026-12-22"
+  },
+  "cido:https://cido.diba.cat/subvencions/22737557": {
+    "resultat": "oportunitat",
+    "vist": "2026-12-31"
   },
   "cido:https://cido.diba.cat/subvencions/6052304": {
     "resultat": "descartada",
