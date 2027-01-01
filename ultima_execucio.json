@@ -1,8 +1,8 @@
 {
-  "data": "2026-12-31",
-  "resum": "Fonts OK 6 · amb error 3 · ítems nous 9 · candidats 1 · oportunitats 1",
+  "data": "2027-01-01",
+  "resum": "Fonts OK 6 · amb error 3 · ítems nous 16 · candidats 0 · oportunitats 0",
   "errors": [
-    "Cercador web de la Diputació: HTTPSConnectionPool(host='cido.diba.cat', port=443): Max retries exceeded with url: /subvencions (Caused by ConnectTimeoutError(<HTTPSConnection(host='cido.diba.cat', port=443) at 0x7fbd490e5280>, 'Connection to cido.diba.cat timed out. (connect timeout=20)')); ScrapingBee HTTP 401",
+    "Cercador web de la Diputació: HTTPSConnectionPool(host='cido.diba.cat', port=443): Max retries exceeded with url: /subvencions (Caused by ConnectTimeoutError(<HTTPSConnection(host='cido.diba.cat', port=443) at 0x7f96ad0e5310>, 'Connection to cido.diba.cat timed out. (connect timeout=20)')); ScrapingBee HTTP 401",
     "Fundació la Caixa: HTTP 403; ScrapingBee HTTP 401",
     "Fundació Banc Sabadell: HTTPSConnectionPool(host='www.fundacionbancosabadell.com', port=443): Max retries exceeded with url: /convocatorias/ (Caused by ReadTimeoutError(\"HTTPSConnectionPool(host='www.fundacionbancosabadell.com', port=443): Read timed out. (read timeout=45)\")); ScrapingBee HTTP 401"
   ]

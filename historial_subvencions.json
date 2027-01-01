@@ -631,6 +631,10 @@
     "resultat": "descartada",
     "vist": "2026-12-31"
   },
+  "boe:BOE-A-2027-85": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
   "boe:BOE-B-2026-31848": {
     "resultat": "descartada",
     "vist": "2026-10-05"
@@ -3838,6 +3842,66 @@
   "boe:BOE-B-2026-43027": {
     "resultat": "descartada",
     "vist": "2026-12-31"
+  },
+  "boe:BOE-B-2027-1": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-10": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-11": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-12": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-13": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-14": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-15": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-2": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-3": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-4": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-5": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-6": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-7": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-8": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
+  },
+  "boe:BOE-B-2027-9": {
+    "resultat": "descartada",
+    "vist": "2027-01-01"
   },
   "cido:https://cido.diba.cat/subvencions/13261189": {
     "resultat": "descartada",
